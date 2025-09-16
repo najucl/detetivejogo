@@ -1,0 +1,2 @@
+# detetivejogo
+detetive em c
